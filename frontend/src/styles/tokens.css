@@ -1,0 +1,33 @@
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #233740;
+  background: #f7f5ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --navy: #102b36;
+  --navy-2: #183c48;
+  --ink: #20353b;
+  --muted: #6a797b;
+  --ivory: #f7f5ef;
+  --paper: #fffefa;
+  --line: #dfdfd6;
+  --gold: #c9aa71;
+  --gold-pale: #eee5d3;
+  --teal: #2f7774;
+  --teal-deep: #205a58;
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", sans-serif;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4.5rem;
+  --space-7: 6rem;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --shadow-soft: 0 16px 48px rgb(16 43 54 / 9%);
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --motion-fast: 180ms;
+  --motion-standard: 320ms;
+}
