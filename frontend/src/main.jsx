@@ -1,17 +1,15 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
-import App from "./app/App.jsx";
-import "./styles/tokens.css";
-import "./styles/global.css";
-import { AuthProvider } from "./context/AuthContext.jsx";
+import App from "./App.jsx";
+import "./styles/globals.css";
+import "./styles/dashboard.css";
+import "./utils/interactions.js";
 
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <BrowserRouter>
-      <AuthProvider>
-        <App />
-      </AuthProvider>
+      <App />
     </BrowserRouter>
   </React.StrictMode>,
 );
