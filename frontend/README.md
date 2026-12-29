@@ -1,5 +1,21 @@
-# Frontend
+# MediBridge India Frontend
 
-React 19, Vite, Tailwind CSS, React Router and Framer Motion. From the repository root, run `npm install`, then `npm run dev`; run `npm run build` for a production bundle.
+A complete frontend demonstration for international healthcare coordination, built with React, Vite, Tailwind CSS and React Router.
 
-Routes and portal shells are Phase 1 foundations. Demo directory entries are not verified providers. No API credentials or patient information belong in `VITE_*` variables.
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+For a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Demonstration limits
+
+All hospital, doctor, patient, quotation and analytics data is fictional. The frontend makes no backend or external AI requests. Contact, account and document interactions are local demonstrations only. Never enter real sensitive patient information.
