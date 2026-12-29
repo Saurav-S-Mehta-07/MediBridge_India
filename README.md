@@ -1,199 +1,124 @@
 # MediBridge India
 
-AI-assisted international medical travel and patient coordination platform.
+### AI-Assisted International Medical Travel & Patient Coordination
 
-## 1. Overview
+MediBridge India is a secure digital platform that brings patients, hospitals, and administrators together in one organized medical travel ecosystem.
 
-MediBridge India connects patients, hospitals and administrators through enquiry, quotation, appointment, document and travel-coordination workflows. It does not provide diagnosis, treatment recommendations or regulated clinical services.
+It simplifies the administrative journey around treatment discovery, enquiry management, hospital quotations, medical documents, appointments, and travel coordination.
 
-## 2. Problem
+---
 
-International care journeys require repeated communication across providers, documents, costs and travel logistics. MediBridge organizes these administrative steps in a single role-based system.
+## About the Project
 
-## 3. Proposed solution
+Seeking medical care across borders can involve complicated communication, repeated form submissions, uncertain costs, scattered documents, and disconnected travel arrangements.
 
-- Database-backed public hospital and doctor discovery.
-- Patient account, profile, enquiry and document management.
-- Hospital-only access to assigned enquiries and consent-authorized information.
-- Structured hospital quotations and patient comparison.
-- Appointment and travel coordination workflows.
-- Persistent notifications and administrative audit records.
-- Server-side Gemini/Groq assistance with safety limits.
+MediBridge India provides a role-based digital workspace to help patients and healthcare providers manage the non-clinical parts of a medical journey clearly and securely.
 
-## 4. Features
+The platform is designed as an administrative coordination tool. It does not diagnose conditions, recommend medical treatment, replace healthcare professionals, or guarantee clinical outcomes.
 
-Patient: profile, enquiries, hospital/doctor discovery, quotations, documents, appointments, travel requests, notifications and AI assistance.
+---
 
-Hospital: assigned enquiries, quotation management, appointments, profile management and notifications.
+## The Problem
 
-Admin: users, providers, treatments, enquiries, quotations, appointments, travel, analytics and audit logs.
+International medical journeys often face:
 
-## 5. Screenshots
+- Limited visibility across hospitals and treatment options
+- Repeated sharing of patient information and medical documents
+- Difficulty comparing hospital costs and quotation details
+- Unclear enquiry progress and appointment updates
+- Scattered communication between patients, hospitals, and coordinators
+- Manual travel planning and follow-up
+- Repeated explanations across multiple languages
+- Insufficient control over who can access sensitive information
 
-Screenshots are not committed in this workspace. Recommended capture points:
+These disconnected steps can make medical travel slower, more stressful, and harder to understand.
 
-- Public hospital and doctor directories.
-- Patient dashboard and enquiry form.
-- Hospital assigned-enquiry workflow.
-- Admin analytics and enquiry assignment.
-- AI assistant and document review.
+---
 
-## 6. Architecture
+## Our Solution
 
-```text
-React/Vite frontend
-        |
-        | HTTP + HTTP-only cookie + CSRF
-        v
-Express REST API
-        |
-        +-- Middleware: auth, roles, validation, CSRF
-        +-- Controllers: HTTP orchestration
-        +-- Services: workflow and AI business logic
-        +-- Mongoose: MongoDB persistence
-        +-- Private storage: local development or S3
-```
+MediBridge India centralizes the medical travel process in one role-based system.
 
-See [architecture](docs/ARCHITECTURE.md), [database schema](docs/DATABASE_SCHEMA.md) and [API documentation](docs/API_DOCUMENTATION.md).
+Patients can discover hospitals and doctors, submit treatment enquiries, receive and compare quotations, upload documents, manage appointments, request travel assistance, and receive notifications.
 
-## 7. Folder structure
+Hospitals can review assigned enquiries, prepare structured quotations, manage appointments, update profiles, and communicate through the platform.
 
-```text
-frontend/src/app
-frontend/src/context
-frontend/src/features
-frontend/src/services
-frontend/src/components
-backend/src/config
-backend/src/constants
-backend/src/controllers
-backend/src/middleware
-backend/src/models
-backend/src/routes
-backend/src/services
-backend/src/validators
-backend/src/views
-docs/
-```
+Administrators can oversee users and providers, assign enquiries, manage quotations and travel requests, review platform activity, view analytics, and maintain audit records.
 
-## 8. Tech stack
+The platform combines operational workflows with privacy controls, including authenticated access, role-based permissions, ownership checks, consent-aware sharing, secure document handling, and server-side AI safety.
 
-- Frontend: React 19, Vite, React Router, Axios, Zod, Tailwind-compatible CSS.
-- Backend: Node.js, Express, Mongoose, JWT, bcryptjs, Zod.
-- Database: MongoDB Atlas or local MongoDB.
-- AI: Google Gemini and Groq.
-- Documents: PDF parsing, Mammoth DOCX parsing and Tesseract OCR.
-- Storage: controlled local storage or private S3-compatible storage.
+---
 
-## 9. Database design
+## Key Features
 
-The Mongoose models cover users, patient profiles, hospitals, doctors, treatments, enquiries, quotations, documents, appointments, travel requests, notifications and audit logs. See [database documentation](docs/DATABASE_SCHEMA.md).
+### For Patients
 
-## 10. API overview
+- Create and manage a personal health and contact profile
+- Discover hospitals and doctors by location and specialty
+- Submit detailed treatment enquiries
+- Set preferred hospitals, travel periods, and budget ranges
+- Control consent for sharing contact details and documents
+- Review hospital quotations and compare estimated costs
+- Upload and manage medical documents
+- Track appointments and travel requests
+- Receive updates and persistent notifications
+- Use AI assistance for authorized journey and quotation summaries
+- Access the platform in a responsive, easy-to-use interface
 
-Main route groups:
+### For Hospitals
 
-```text
-/api/v1/auth
-/api/v1/users
-/api/v1/patients
-/api/v1/hospitals
-/api/v1/doctors
-/api/v1/treatments
-/api/v1/enquiries
-/api/v1/quotations
-/api/v1/documents
-/api/v1/appointments
-/api/v1/travel
-/api/v1/notifications
-/api/v1/admin
-/api/v1/ai
-/api/v1/health
-```
+- Maintain hospital profile and provider information
+- Review enquiries assigned to the hospital
+- Respond with structured, transparent quotations
+- Separate indicative estimates from formal quotations
+- Manage appointment records
+- View only information authorized for an assigned enquiry
+- Track notifications and account activity
+- Work through a dedicated hospital dashboard
 
-## 11. AI architecture
+### For Administrators
 
-AI providers are configured on the backend. The primary and fallback providers are selected through environment variables. Patient context is filtered to authorized records. Full details are in [AI architecture](docs/AI_ARCHITECTURE.md) and [AI safety](docs/AI_SAFETY.md).
+- Manage patient and hospital user accounts
+- Review and publish hospital and doctor listings
+- Manage treatments and service categories
+- Review enquiries and assign hospitals
+- Monitor quotations and appointments
+- Manage travel assistance requests
+- Review platform analytics
+- Track audit logs and important account activity
+- Maintain control across the complete coordination workflow
 
-## 12. Security
+---
 
-- bcrypt password hashing.
-- HTTP-only JWT session cookies.
-- CSRF tokens for authenticated mutations.
-- Server-side role and ownership checks.
-- Zod request validation.
-- CORS allowlist and Helmet.
-- Per-route and global rate limits.
-- Private document metadata and storage keys.
-- No provider keys in frontend code.
+## AI-Assisted Support
 
-This repository is not a legal or regulatory compliance certification.
+MediBridge India includes AI assistance for administrative guidance and information navigation.
 
-## 13. Local installation
+The AI assistant can:
 
-Requirements: Node.js 20.19+ and npm 9+.
+- Summarize authorized patient journey details
+- Help search for published hospitals using stated preferences
+- Explain submitted quotation fields
+- Support multiple requested languages
+- Provide administrative responses without presenting clinical diagnosis or treatment recommendations
 
-```bash
-npm install
-cp backend/.env.example backend/.env
-cp frontend/.env.example frontend/.env
-npm run dev:backend
-npm run dev:frontend
-```
+AI requests are handled by the backend through configured providers, with prompt validation, usage limits, safety prompts, and patient-only access for sensitive journey features.
 
-Frontend: `http://localhost:5173`  
-Backend: `http://localhost:5000`
+> AI assistance is informational only and should not be considered medical advice.
 
-## 14. Environment variables
+---
 
-Backend: `MONGODB_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN`, `FRONTEND_URL`, `STORAGE_DRIVER`, provider credentials/models and AI fallback settings.
+## Security and Privacy
 
-Frontend: `VITE_API_URL`, for example `http://localhost:5000/api/v1`.
+MediBridge India is built around controlled access and explicit authorization:
 
-See [environment variables](docs/ENVIRONMENT_VARIABLES.md).
+- Password hashing
+- HTTP-only authentication cookies
+- CSRF protection for authenticated mutations
+- Server-side role and ownership validation
+- Patient consent controls for document and contact sharing
+- Private document metadata and storage paths
+- Request validation and rate limiting
+- Audit records for important administrative actions
 
-## 15. Demo account setup
-
-```bash
-npm run seed --workspace backend
-```
-
-The seed creates demo-only accounts and records. It is disabled by the seed script in production.
-
-## 16. Development scripts
-
-```bash
-npm run dev:frontend
-npm run dev:backend
-npm run build
-npm test
-npm run check
-npm run seed --workspace backend
-```
-
-## 17. Testing
-
-Backend tests use Node's test runner and Supertest. Run `npm test`. Current tests cover health status, authentication, role input rejection, prompt injection, safety messaging and missing provider configuration.
-
-See [testing documentation](docs/TESTING.md).
-
-## 18. Deployment
-
-The repository includes `render.yaml` for a Render API and static frontend. Deploy MongoDB Atlas, configure `FRONTEND_URL` and `VITE_API_URL`, and use private S3-compatible storage in production. See [deployment](docs/DEPLOYMENT.md).
-
-## 19. Known limitations
-
-- Live provider calls require valid Gemini and/or Groq credentials.
-- Full database workflow acceptance depends on a running MongoDB instance.
-- Real-world accreditation evidence is not verified without provider-controlled evidence.
-- Render filesystem storage is unsuitable for permanent documents.
-- This workspace does not claim external-provider, legal or clinical compliance certification.
-
-## 20. Future enhancements
-
-- Streaming AI responses.
-- Production S3 document upload/download UI review flow.
-- Full appointment state transitions across both roles.
-- Notification deep links.
-- Integration tests against MongoDB Memory Server.
-- Observability, provider usage dashboards and external storage lifecycle policies.
+These controls protect the workflow, but do not replace applicable clinical, legal, medical, or data-protection obligations.
