@@ -1,3 +1,4 @@
+import "./Navbar.css";
 import { ArrowUpRight, Menu } from "lucide-react";
 import { Link, NavLink } from "react-router-dom";
 

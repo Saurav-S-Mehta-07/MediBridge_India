@@ -44,7 +44,7 @@ export default function DashboardLayout({ role = "patient", title, nav }) {
       <div className="dashboard-main">
         <header className="dashboard-topbar">
           <details className="dashboard-menu">
-            <summary>
+          <summary aria-label="Toggle dashboard navigation">
               <Menu size={20} />
             </summary>
             <nav>

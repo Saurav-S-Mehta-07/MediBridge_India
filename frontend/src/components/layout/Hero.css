@@ -1,0 +1,130 @@
+.hero {
+  min-height: 620px;
+  background: var(--espresso);
+  display: grid;
+  grid-template-columns: 44% 56%;
+  color: white;
+  overflow: hidden;
+}
+.hero-copy {
+  padding: 90px 8% 70px 12.5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.hero-copy h1 {
+  font-family: var(--serif);
+  font-size: clamp(48px, 5vw, 76px);
+  line-height: 0.98;
+  font-weight: 400;
+  margin: 18px 0 24px;
+  max-width: 650px;
+}
+.hero-text {
+  max-width: 570px;
+  color: #e7dfd6;
+  font-size: 17px;
+}
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 30px;
+}
+.hero-assurance {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #d4c8bb;
+  font-size: 12px;
+  margin-top: 40px;
+}
+.hero-media {
+  position: relative;
+  margin: 28px 28px 28px 0;
+}
+.hero-media > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-media:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(73, 51, 38, 0.12), transparent 50%);
+}
+.hero-floating-card {
+  position: absolute;
+  z-index: 2;
+  left: -38px;
+  bottom: 72px;
+  width: 170px;
+  height: 150px;
+  background: var(--ivory);
+  color: var(--espresso);
+  padding: 22px;
+}
+.hero-floating-card strong {
+  font-family: var(--serif);
+  font-size: 21px;
+  line-height: 1.15;
+}
+.float-label {
+  display: block;
+  text-transform: uppercase;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  margin-bottom: 25px;
+  color: var(--gold);
+}
+.hero-image-label {
+  position: absolute;
+  z-index: 2;
+  right: 20px;
+  bottom: 16px;
+  font-size: 10px;
+  color: white;
+}@media (max-width: 1024px) {
+  .hero {
+    grid-template-columns: 52% 48%;
+  }
+  .hero-copy {
+    padding-left: 8%;
+  }
+}
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .hero-copy {
+    padding: 70px 20px;
+  }
+  .hero-copy h1 {
+    font-size: 46px;
+  }
+  .hero-media {
+    height: 420px;
+    margin: 0;
+  }
+  .hero-floating-card {
+    left: 20px;
+  }
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+@media (max-width: 430px) {
+  .hero-copy h1 {
+    font-size: 40px;
+  }
+  .hero-media {
+    height: 330px;
+  }
+  .hero-floating-card {
+    width: 150px;
+    height: 130px;
+  }
+}

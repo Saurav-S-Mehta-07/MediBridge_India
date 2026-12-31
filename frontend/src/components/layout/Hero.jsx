@@ -1,3 +1,4 @@
+import "./Hero.css";
 import { ArrowRight, ArrowUpRight, ShieldCheck } from "lucide-react";
 import { Link } from "react-router-dom";
 

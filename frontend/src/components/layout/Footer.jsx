@@ -1,3 +1,4 @@
+import "./Footer.css";
 import { ArrowUpRight, Instagram, Linkedin, Youtube } from "lucide-react";
 import { Link } from "react-router-dom";
 
