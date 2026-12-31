@@ -1,3 +1,6 @@
+import "./styles/globals.css";
+import "./styles/shared.css";
+import "./styles/dashboard.css";
 import { Navigate, Route, Routes } from "react-router-dom";
 import { PublicLayout, HomePage } from "./pages/PublicPages.jsx";
 import { AboutPage, AiAssistantPage, ContactPage, HowItWorksPage, NotFoundPage, PrivacyPage, TermsPage, TravelPage } from "./pages/PublicInfoPages.jsx";
