@@ -5,11 +5,17 @@ export default function Navbar() {
   return (
     <header className="site-header">
       <Link className="brand" to="/" aria-label="MediBridge India home">
-        <span className="brand-mark">M<span>+</span></span>
-        <span className="brand-name">MediBridge <small>INDIA</small></span>
+        <span className="brand-mark">
+          M<span>+</span>
+        </span>
+        <span className="brand-name">
+          MediBridge <small>INDIA</small>
+        </span>
       </Link>
       <details className="mobile-nav">
-        <summary aria-label="Open navigation"><Menu size={22} /></summary>
+        <summary aria-label="Open navigation">
+          <Menu size={22} />
+        </summary>
         <nav aria-label="Mobile navigation">
           <Link to="/hospitals">Find Hospitals</Link>
           <Link to="/treatments">Treatments</Link>
@@ -17,7 +23,9 @@ export default function Navbar() {
           <Link to="/ai-assistant">AI Assistant</Link>
           <Link to="/about">About Us</Link>
           <Link to="/login">Login</Link>
-          <Link className="nav-mobile-cta" to="/register">Get Started</Link>
+          <Link className="nav-mobile-cta" to="/register">
+            Get Started
+          </Link>
         </nav>
       </details>
       <nav className="desktop-nav" aria-label="Primary navigation">
@@ -29,8 +37,12 @@ export default function Navbar() {
         <NavLink to="/about">About Us</NavLink>
       </nav>
       <div className="header-actions">
-        <Link className="login-link" to="/login">Login</Link>
-        <Link className="button button-primary" to="/register">Get Started <ArrowUpRight size={16} /></Link>
+        <Link className="login-link" to="/login">
+          Login
+        </Link>
+        <Link className="button button-primary" to="/register">
+          Get Started <ArrowUpRight size={16} />
+        </Link>
       </div>
     </header>
   );
