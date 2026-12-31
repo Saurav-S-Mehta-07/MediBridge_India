@@ -1,0 +1,240 @@
+.info-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+}
+.info-layout h3 {
+  font-family: var(--serif);
+  font-size: 22px;
+}
+.capability-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 35px;
+}
+.capability-grid article {
+  background: white;
+  padding: 24px;
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.capability-grid svg {
+  color: var(--sage);
+}
+.timeline {
+  max-width: 900px;
+}
+.timeline article {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  border-bottom: 1px solid var(--line);
+  padding: 24px 0;
+}
+.timeline article > span {
+  font-family: var(--serif);
+  color: var(--gold);
+}
+.timeline h3 {
+  font-family: var(--serif);
+  font-size: 24px;
+  margin: 0;
+}
+.timeline p {
+  color: var(--grey);
+}
+.travel-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.travel-grid article {
+  padding: 28px;
+  border: 1px solid var(--line);
+  background: white;
+}
+.travel-grid h3 {
+  font-family: var(--serif);
+  font-size: 24px;
+}
+.travel-grid p {
+  color: var(--grey);
+}
+.chat-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+  gap: 30px;
+}
+.chat-window,
+.chat-layout aside {
+  border: 1px solid var(--line);
+  background: white;
+}
+.chat-header {
+  height: 72px;
+  padding: 0 22px;
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.chat-header strong,
+.chat-header span {
+  display: block;
+}
+.chat-header span {
+  font-size: 10px;
+  color: var(--sage);
+}
+.chat-header button {
+  border: 0;
+  background: transparent;
+  color: var(--grey);
+  font-size: 11px;
+}
+.chat-messages {
+  height: 430px;
+  overflow: auto;
+  padding: 24px;
+  background: #fbfaf7;
+}
+.chat-bubble {
+  max-width: 75%;
+  padding: 13px 16px;
+  border-radius: 12px;
+  margin: 10px 0;
+  font-size: 13px;
+}
+.suggested-prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+.suggested-prompts button {
+  border: 1px solid var(--line);
+  background: white;
+  padding: 8px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+.chat-form {
+  display: flex;
+  border-top: 1px solid var(--line);
+  padding: 12px;
+}
+.chat-form input {
+  flex: 1;
+  height: 48px;
+  border: 0;
+  padding: 0 12px;
+}
+.chat-form button {
+  border: 0;
+  background: var(--espresso);
+  color: white;
+  padding: 0 18px;
+}
+.chat-layout aside {
+  padding: 28px;
+  height: max-content;
+}
+.chat-layout aside h3 {
+  font-family: var(--serif);
+}
+.chat-layout aside p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.chat-layout aside svg {
+  color: var(--sage);
+}
+.chat-layout aside .safety-copy {
+  display: block;
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+  padding-top: 20px;
+  font-size: 11px;
+  color: var(--grey);
+}
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 60px;
+}
+.contact-layout aside {
+  background: var(--sand);
+  padding: 35px;
+  height: max-content;
+}
+.contact-layout aside h2 {
+  font-family: var(--serif);
+}
+.contact-layout aside p {
+  display: flex;
+  gap: 8px;
+}
+.contact-form {
+  background: white;
+  padding: 35px;
+  border: 1px solid var(--line);
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.form-grid label {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+}
+.contact-form textarea {
+  height: 150px;
+  padding-top: 12px;
+}
+.form-success {
+  color: var(--sage);
+  font-size: 12px;
+}
+.legal-copy {
+  max-width: 900px;
+}
+.not-found {
+  min-height: 70vh;
+  text-align: center;
+  padding: 120px 20px;
+}
+.not-found > span {
+  color: var(--gold);
+  letter-spacing: 0.2em;
+}
+.not-found h1 {
+  font-family: var(--serif);
+  font-size: 60px;
+  margin: 10px;
+}@media (max-width: 768px) {
+  .chat-layout {
+    grid-template-columns: 1fr;
+  }
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+  .capability-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 430px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .chat-messages {
+    height: 360px;
+  }
+  .chat-bubble {
+    max-width: 88%;
+  }
+}
