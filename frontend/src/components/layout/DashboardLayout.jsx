@@ -43,7 +43,12 @@ export default function DashboardLayout({ role = "patient", title, nav }) {
       </aside>
       <div className="dashboard-main">
         <header className="dashboard-topbar">
-          <details className="dashboard-menu">
+          <details
+            className="dashboard-menu"
+            onClick={(event) => {
+              if (event.target.closest("a")) event.currentTarget.open = false;
+            }}
+          >
           <summary aria-label="Toggle dashboard navigation">
               <Menu size={20} />
             </summary>

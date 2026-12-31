@@ -72,6 +72,12 @@
   display: flex;
   align-items: center;
   gap: 6px;
+  min-height: 44px;
+}
+.form-options label input {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
 }
 .role-picker {
   border: 1px solid var(--line);
@@ -86,12 +92,18 @@
 }
 .role-picker label {
   border: 1px solid var(--line);
-  height: 42px;
+  min-height: 44px;
+  padding: 0 8px;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
   font-size: 12px;
+}
+.role-picker label input {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
 }
 .auth-switch {
   text-align: center;

@@ -13,8 +13,13 @@ export default function Navbar() {
           MediBridge <small>INDIA</small>
         </span>
       </Link>
-      <details className="mobile-nav">
-        <summary aria-label="Open navigation">
+      <details
+        className="mobile-nav"
+        onClick={(event) => {
+          if (event.target.closest("a")) event.currentTarget.open = false;
+        }}
+      >
+        <summary aria-label="Toggle navigation menu">
           <Menu size={22} />
         </summary>
         <nav aria-label="Mobile navigation">

@@ -116,6 +116,7 @@
 .suggested-prompts button {
   border: 1px solid var(--line);
   background: white;
+  min-height: 44px;
   padding: 8px 10px;
   border-radius: 20px;
   font-size: 11px;

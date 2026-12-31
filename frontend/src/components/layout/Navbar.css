@@ -86,7 +86,7 @@
   .desktop-nav, .header-actions { display: none; }
   .mobile-nav { display: block; }
   .mobile-nav > summary {
-    width: 42px; height: 42px; border: 1px solid var(--line);
+    width: 44px; height: 44px; border: 1px solid var(--line);
     display: grid; place-items: center;
   }
   .mobile-nav nav {
@@ -112,8 +112,8 @@
     display: block;
   }
   .mobile-nav > summary {
-    width: 42px;
-    height: 42px;
+    width: 44px;
+    height: 44px;
     border: 1px solid var(--line);
     display: grid;
     place-items: center;

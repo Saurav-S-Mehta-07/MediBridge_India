@@ -1,5 +1,4 @@
 import "./styles/globals.css";
-import "./styles/shared.css";
 import "./styles/dashboard.css";
 import { Navigate, Route, Routes } from "react-router-dom";
 import { PublicLayout, HomePage } from "./pages/PublicPages.jsx";
