@@ -1,3 +1,4 @@
+import "./PublicPages.css";
 import {
   ArrowRight,
   ArrowUpRight,
