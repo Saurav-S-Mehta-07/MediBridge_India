@@ -1,3 +1,4 @@
+import "./HospitalPages.css";
 import { ArrowLeft, ArrowUpRight, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 import Card from "../components/common/Card.jsx";
