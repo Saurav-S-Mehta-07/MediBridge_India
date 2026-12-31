@@ -1,3 +1,4 @@
+import "./AuthPages.css";
 import { ArrowUpRight, Eye, EyeOff, ShieldCheck } from "lucide-react";
 import { Link } from "react-router-dom";
 
