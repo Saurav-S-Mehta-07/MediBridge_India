@@ -1,3 +1,4 @@
+import "./PublicInfoPages.css";
 import { ArrowUpRight, Check, Mail, MapPin, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 
