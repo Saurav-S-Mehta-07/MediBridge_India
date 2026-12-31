@@ -177,6 +177,10 @@
   background: white;
   padding: 0 12px;
 }
+.directory-toolbar input,
+.directory-toolbar select {
+  min-width: 0;
+}
 .empty-state {
   text-align: center;
   padding: 100px 20px;
